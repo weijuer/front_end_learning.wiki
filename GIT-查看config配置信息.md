@@ -34,3 +34,8 @@ git config user.name “your Name”
 
 git config user.email “gitlab@xx.com”
 ```
+
+去掉已经托管的文件或目录（xxxx为目录或文件名），然后提交即可
+```
+git rm -r --cached "xxxx"
+```
