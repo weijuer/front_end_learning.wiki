@@ -39,3 +39,8 @@ git config user.email “gitlab@xx.com”
 ```
 git rm -r --cached "xxxx"
 ```
+
+清除本地无用远程分支
+```bash
+git remote prune origin
+```
